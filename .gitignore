@@ -5,6 +5,7 @@
 # --- Notas internas de trabajo (no se publican en GitHub) ---
 MEMORIA.md
 BITACORA.md
+INFORME_REA.md
 
 # --- Dependencias / build (por si se agregan herramientas) ---
 node_modules/
