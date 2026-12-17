@@ -3,130 +3,131 @@
 </p>
 
 <p align="center">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-ES2020-F7DF1E?logo=javascript&logoColor=black">
-  <img alt="Sin dependencias" src="https://img.shields.io/badge/Sin%20dependencias-0-6366F1">
-  <img alt="100 % cliente" src="https://img.shields.io/badge/100%25-cliente-0EA5E9">
-  <img alt="Backend" src="https://img.shields.io/badge/backend-ninguno-0F172A">
-  <img alt="Licencia" src="https://img.shields.io/badge/Licencia-sin%20definir-64748B">
+  <img alt="Gratis" src="https://img.shields.io/badge/Gratis-100%25-22C55E">
+  <img alt="Sin registro" src="https://img.shields.io/badge/Sin%20registro-Listo-6366F1">
+  <img alt="Sin instalar apps" src="https://img.shields.io/badge/Sin%20instalar%20apps-Solo%20navegador-0EA5E9">
+  <img alt="Celular y PC" src="https://img.shields.io/badge/Celular%20y%20PC-Compatible-0F172A">
+  <img alt="Fácil de usar" src="https://img.shields.io/badge/F%C3%A1cil%20de%20usar-3%20pasos-F59E0B">
 </p>
 
 <p align="center">
-  <b>REA + implementación 100 % cliente · Descargador de videos y GIFs de X (Twitter)</b><br>
-  pegá el enlace · resolvé el post · elegí la calidad · descargá directo desde la CDN de X.
+  <b>Descargá videos y GIFs de X (Twitter) en segundos</b><br>
+  Pegá el enlace, elegí la calidad y guardá el archivo. Sin cuentas, sin instalar apps y sin vueltas.
 </p>
 
-
+<p align="center">
+  <a href="https://giangougeon.github.io/ClipTweet/"><b>Probar ClipTweet</b></a>
+</p>
 
 ---
-
-**Para probarlo** · [Puesta en marcha](#puesta-en-marcha) · [Cómo funciona](#cómo-funciona) · [Ingeniería inversa](#ingeniería-inversa-rea) · [Capturas](#capturas) · [Verificación](#verificación)
 
 ## Contenido
 
-- [<img src="docs/iconos/target.svg" width="16" height="16" alt=""> ¿Qué es?](#qué-es)
+- [<img src="docs/iconos/target.svg" width="16" height="16" alt=""> ¿Qué es ClipTweet?](#qué-es-cliptweet)
+- [<img src="docs/iconos/zap.svg" width="16" height="16" alt=""> Cómo se usa](#cómo-se-usa)
 - [<img src="docs/iconos/sparkles.svg" width="16" height="16" alt=""> Funcionalidades](#funcionalidades)
 - [<img src="docs/iconos/monitor-smartphone.svg" width="16" height="16" alt=""> Capturas](#capturas)
-- [<img src="docs/iconos/repeat.svg" width="16" height="16" alt=""> Cómo funciona](#cómo-funciona)
-- [<img src="docs/iconos/radio-tower.svg" width="16" height="16" alt=""> Ingeniería inversa (REA)](#ingeniería-inversa-rea)
-- [<img src="docs/iconos/server.svg" width="16" height="16" alt=""> Fuentes de datos y CORS](#fuentes-de-datos-y-cors)
-- [<img src="docs/iconos/wrench.svg" width="16" height="16" alt=""> Tecnologías](#tecnologías)
-- [<img src="docs/iconos/rocket.svg" width="16" height="16" alt=""> Puesta en marcha](#puesta-en-marcha)
-- [<img src="docs/iconos/flask-conical.svg" width="16" height="16" alt=""> Verificación](#verificación)
-- [<img src="docs/iconos/triangle-exclamation-point.svg" width="16" height="16" alt=""> Limitaciones](#limitaciones)
-- [<img src="docs/iconos/book-open.svg" width="16" height="16" alt=""> Documentación](#documentación)
+- [<img src="docs/iconos/book-open.svg" width="16" height="16" alt=""> Preguntas frecuentes](#preguntas-frecuentes)
+- [<img src="docs/iconos/triangle-exclamation-point.svg" width="16" height="16" alt=""> Uso responsable](#uso-responsable)
 
 ---
 
-## ¿Qué es?
+## ¿Qué es ClipTweet?
 
-ClipTweet permite descargar los videos y GIFs de un post de X (Twitter) sin instalar nada ni crear cuentas. Pegás el enlace —o solo el ID del post—, la app resuelve todas las calidades MP4 disponibles y las descarga directo desde la CDN de X (`video.twimg.com`) a tu dispositivo. Todo ocurre en el navegador: **solo HTML, CSS y JavaScript**, sin frameworks, sin build y sin backend propio.
+ClipTweet es una herramienta gratuita para descargar los videos y GIFs públicos de X (Twitter) a tu celular o computadora. No hace falta crear una cuenta ni instalar nada: abrís la página, pegás el enlace del post y elegís en qué calidad querés guardar el video.
 
-El proyecto nace de una ingeniería inversa (REA) sobre [twittervideodownloader.com](https://twittervideodownloader.com/): se analizó cómo ese sitio resuelve y entrega los videos y se construyó una implementación nueva que conserva la misma idea —el archivo se baja directo de la CDN de X— pero elimina el servidor intermediario. El detalle está en [`INFORME_REA.md`](INFORME_REA.md).
+La descarga se hace directo desde X hasta tu dispositivo, sin servidores intermediarios ni almacenamiento propio. ClipTweet nació como una alternativa simple a otros descargadores, pensada para que cualquiera pueda guardar un video en tres pasos, sin conocimientos técnicos.
 
-| Pieza | Rol | Dónde |
-| --- | --- | --- |
-| <img src="docs/iconos/globe.svg" width="18" height="18" alt=""> **Interfaz** | Búsqueda, tarjetas de resultados, pasos, preguntas frecuentes, vista previa y avisos. | [`index.html`](index.html) · [`styles.css`](styles.css) |
-| <img src="docs/iconos/zap.svg" width="18" height="18" alt=""> **Lógica** | Parseo del enlace, consulta a las fuentes, normalización, render, descarga y preferencias. | [`app.js`](app.js) |
-| <img src="docs/iconos/plug.svg" width="18" height="18" alt=""> **Datos** | Resolución del post mediante APIs públicas con CORS abierto. | `api.fxtwitter.com` (primaria) · `api.vxtwitter.com` (respaldo) |
-| <img src="docs/iconos/download.svg" width="18" height="18" alt=""> **Descarga** | Transferencia directa desde la CDN de X al navegador, con progreso. | `video.twimg.com` |
-| <img src="docs/iconos/radio-tower.svg" width="18" height="18" alt=""> **REA** | Flujo observado del sitio original, evidencias y comparación. | [`INFORME_REA.md`](INFORME_REA.md) |
+| Lo que te gusta | Cómo funciona |
+| --- | --- |
+| **Gratis y sin registro** | No hay cuentas, contraseñas, correos ni suscripciones. |
+| **Sin instalar nada** | Se usa desde el navegador, en el celular o en la computadora. |
+| **Varias calidades** | Elegís entre las versiones disponibles según nitidez y tamaño. |
+| **Vista previa** | Podés mirar el video antes de descargarlo. |
 
-La interfaz arranca en español o inglés según el idioma del navegador y en tema claro u oscuro según `prefers-color-scheme`; ambos se pueden cambiar desde el encabezado. En escritorio cada resultado se muestra como una tarjeta de dos columnas (miniatura a la izquierda, autor, texto y variantes a la derecha); en pantallas chicas las columnas se apilan y los botones se simplifican.
+---
 
-> **Sin backend ni cuentas.** No hay servidor propio, ni base de datos, ni registro. Solo se guardan preferencias (tema e idioma) y los últimos seis posts resueltos en el `localStorage` del navegador.
+## Cómo se usa
+
+1. **Copiá el enlace del post.** En X, tocá el menú del post (⋯) y elegí «Copiar enlace». También podés pegar solo el número del post.
+2. **Pegalo en ClipTweet.** Escribilo o pegalo en el cuadro de búsqueda y tocá «Obtener video».
+3. **Elegí la calidad y descargá.** ClipTweet muestra las versiones disponibles con una estimación del peso del archivo. Tocá «Descargar» en la que prefieras y listo.
+
+> **Tip:** Tocando la miniatura se abre una vista previa para ver el video antes de descargarlo. El botón de copiar guarda el enlace directo del video por si lo necesitás después.
 
 ---
 
 ## Funcionalidades
 
-| Función | Detalle |
+| Función | Qué hace |
 | --- | --- |
-| Búsqueda | Acepta enlaces de `x.com` y `twitter.com` (también `www.`, `mobile.`, `m.`), `fxtwitter`, `vxtwitter`, `fixupx`, `fixvx`, `twittpr` y `nitter`; rutas `/status/<id>`, `/statuses/<id>`, `/i/web/status/<id>`, `/video/1`, parámetro `?id=<id>` o solo el ID numérico (1 a 25 dígitos). |
-| Resolución con respaldo | `api.fxtwitter.com` como fuente primaria y `api.vxtwitter.com` como respaldo. Timeout de 12 s por consulta con `AbortController` y mensajes diferenciados: enlace inválido, post inexistente, post sin videos ni GIFs, servicio saturado (429) o error de red. |
-| Tarjetas | Miniatura, tipo (VIDEO o GIF), duración, autor con avatar y arroba, fecha, texto del post y una nota cuando el video proviene de un post citado. |
-| Calidades | Todas las variantes MP4 de `video.twimg.com` deduplicadas y ordenadas por bitrate y resolución, con badge **Mejor calidad**, **Calidad media**, **Calidad baja** o **Única calidad**, bitrate y tamaño estimado (`bitrate × duración ÷ 8`). |
-| Descarga | `fetch` en streaming con barra de progreso y porcentaje → `Blob` → `<a download>` con nombre propio `cliptweet_<autor>_<id>[_gif]_<WxH>.mp4`. Si el `fetch` falla, abre el MP4 directo en una pestaña nueva. Botón extra para copiar el enlace directo del MP4. |
-| Vista previa | `<dialog>` con `<video controls>` que reproduce la mejor calidad directo desde la CDN. Se cierra con `Escape`, con el botón o haciendo clic fuera; al cerrarse se libera el video. |
-| Recientes | Los últimos 6 posts resueltos quedan como chips clicables debajo del buscador (persistidos en `localStorage`, con botón para borrarlos). |
-| Idioma y tema | Español / inglés y claro / oscuro, persistidos en `localStorage` y con `<meta name="theme-color">` sincronizado. |
-| Accesibilidad y UX | Regiones `aria-live`, `role="alert"`, foco visible, botones etiquetados, vista previa accesible por teclado (`Enter` o `Espacio` sobre la miniatura) y soporte de `prefers-reduced-motion`. |
-
-> **GIFs y posts citados.** X sirve los GIFs como MP4, así que se descargan igual que un video (el archivo lleva el sufijo `_gif`). Si el post principal no tiene video pero el citado sí, el video citado aparece como una tarjeta etiquetada con la cuenta de origen.
+| <img src="docs/iconos/download.svg" width="18" height="18" alt=""> **Descarga directa** | Guarda el video o GIF directo desde X a tu dispositivo, sin intermediarios. |
+| <img src="docs/iconos/sparkles.svg" width="18" height="18" alt=""> **Todas las calidades** | Muestra las versiones disponibles (por ejemplo, 720p, 540p o 320p) con un tamaño estimado. |
+| <img src="docs/iconos/monitor-smartphone.svg" width="18" height="18" alt=""> **Vista previa** | Reproduce el video en una ventana antes de descargarlo. |
+| <img src="docs/iconos/repeat.svg" width="18" height="18" alt=""> **GIFs y posts citados** | Descarga GIFs (X los entrega como MP4) y también videos de posts citados. |
+| <img src="docs/iconos/zap.svg" width="18" height="18" alt=""> **Recientes** | Guarda los últimos enlaces consultados para volver a usarlos con un clic. |
+| <img src="docs/iconos/globe.svg" width="18" height="18" alt=""> **Español e inglés** | Cambia el idioma de la interfaz desde el botón EN/ES. |
+| <img src="docs/iconos/palette.svg" width="18" height="18" alt=""> **Tema claro u oscuro** | Se adapta al modo de tu dispositivo o se cambia con un botón. |
+| <img src="docs/iconos/plug.svg" width="18" height="18" alt=""> **Sin instalar nada** | Funciona en el navegador; no hay apps ni programas que descargar. |
 
 ---
 
 ## Capturas
 
-| Inicio · tema oscuro | Inicio · tema claro |
+| Inicio · tema oscuro | Resultados · tema oscuro |
 | --- | --- |
-| ![Inicio en tema oscuro](docs/capturas/inicio-oscuro.png) | ![Inicio en tema claro](docs/capturas/inicio-claro.png) |
+| ![Inicio en tema oscuro](docs/capturas/inicio-oscuro.png) | ![Resultados en tema oscuro](docs/capturas/resultados-oscuro.png) |
 
-| Resultados · tema claro | Vista previa |
+| Inicio · tema claro | Resultados · tema claro |
 | --- | --- |
-| ![Resultados en tema claro](docs/capturas/resultados-claro.png) | ![Vista previa del video en un diálogo](docs/capturas/vista-previa.png) |
+| ![Inicio en tema claro](docs/capturas/inicio-claro.png) | ![Resultados en tema claro](docs/capturas/resultados-claro.png) |
 
 <p align="center">
-  <img src="docs/capturas/movil.png" alt="ClipTweet en móvil: inicio y resultados a 390 px de ancho" width="820">
+  <img src="docs/capturas/vista-previa.png" alt="Vista previa del video en ClipTweet" width="820">
   <br>
-  <sub>Vista móvil (390 × 844): inicio y resultados con las tres calidades disponibles.</sub>
+  <sub>Vista previa: mirá el video antes de descargarlo.</sub>
+</p>
+
+<p align="center">
+  <img src="docs/capturas/movil.png" alt="ClipTweet en móvil: inicio y resultados" width="820">
+  <br>
+  <sub>En el celular: inicio y resultados con las calidades disponibles.</sub>
 </p>
 
 ---
 
-## Cómo funciona
+## Preguntas frecuentes
 
-```mermaid
-flowchart TD
-    U["Enlace del post o ID"] --> P["extractTweetId()<br/><sub>limpia y valida el enlace</sub>"]
-    P --> FX["api.fxtwitter.com/status/{id}<br/><sub>fuente primaria · CORS * · timeout 12 s</sub>"]
-    FX -->|"200 con media"| N["Normalizar medios<br/><sub>video · GIF · post citado</sub>"]
-    FX -->|"404"| E1["Post no encontrado"]
-    FX -->|"sin media o error"| VX["api.vxtwitter.com/Twitter/status/{id}<br/><sub>respaldo · CORS *</sub>"]
-    VX -->|"JSON con video"| N
-    VX -->|"sin video o HTML"| E2["Post sin videos ni GIFs"]
-    N --> R["Tarjetas con variantes MP4<br/><sub>resolución · bitrate · tamaño estimado</sub>"]
-    R --> D["Descargar calidad"]
-    D --> CDN["video.twimg.com<br/><sub>CDN de X · ACAO = Origin</sub>"]
-    CDN --> B["Blob → &lt;a download&gt;"]
-    B --> F["cliptweet_autor_id_WxH.mp4"]
+**¿Es gratis?**
+Sí. ClipTweet no tiene costo, no requiere suscripción ni registro.
 
-    style P fill:#0f172a,color:#fff,stroke:#334155
-    style FX fill:#4338ca,color:#fff,stroke:#312e81
-    style VX fill:#0e7490,color:#fff,stroke:#164e63
-    style N fill:#4f46e5,color:#fff,stroke:#3730a3
-    style CDN fill:#0f172a,color:#fff,stroke:#334155
-    style B fill:#15803d,color:#fff,stroke:#14532d
-    style F fill:#0369a1,color:#fff,stroke:#0c4a6e
-```
+**¿Necesito crear una cuenta?**
+No. Solo pegás el enlace del post.
 
-- **Parseo.** `extractTweetId()` acepta URLs con o sin esquema, valida el dominio contra una lista de hosts permitidos y extrae el ID de `/status/<id>`, `/statuses/<id>`, `?id=<id>` o del texto si son solo dígitos. Si no lo reconoce, devuelve `null` y la app muestra el error de enlace sin lanzar ninguna petición.
-- **Resolución.** `resolveTweet()` consulta fxtwitter; un 404 se propaga como «post no encontrado» y no gasta el respaldo. Si fxtwitter no trae medios, responde 429 o falla la red, se prueba vxtwitter, que puede responder HTML con HTTP 200 en los errores: por eso se valida que el cuerpo sea JSON con `tweetID` antes de usarlo.
-- **Normalización.** `normalizeFx()` y `normalizeVx()` convierten la respuesta a `{ meta, items[] }`: tipo (`video` o `gif`), miniatura, duración, autor, fecha y variantes MP4 de `video.twimg.com` deduplicadas. Los videos del post citado se agregan como un ítem más con `fromQuote`.
-- **Render.** `decorateVariants()` ordena las variantes por bitrate y resolución y asigna el nivel (mejor, media, baja o única). Cada tarjeta se arma con DOM y SVG propios; los textos salen de un diccionario ES/EN.
-- **Descarga.** `downloadVariant()` lee el cuerpo con `ReadableStream` para pintar el progreso, arma un `Blob`, crea un object URL temporal y dispara un `<a download>` con el nombre generado. El object URL se revoca a los dos minutos; si algo falla, se abre el MP4 en una pestaña nueva.
+**¿Funciona en el celular?**
+Sí. Funciona en el navegador de tu celular o computadora (Chrome, Safari, Firefox y similares).
+
+**¿Dónde se guarda el video?**
+En la carpeta de descargas del navegador. En Android suele ser «Descargas»; en iPhone, la app «Archivos» → «Descargas».
+
+**¿De dónde se descargan los archivos?**
+Directamente desde X a tu dispositivo. ClipTweet no almacena videos ni los sube a otro servidor.
+
+**¿Sirve para cualquier post?**
+Funciona con posts públicos que todavía existen y tengan al menos un video o GIF. Si el post solo tiene fotos o texto, ClipTweet te avisa.
+
+**¿Por qué un GIF se descarga como MP4?**
+Porque X entrega los GIF como videos MP4. ClipTweet los guarda en ese formato para que se reproduzcan en cualquier reproductor.
+
+**¿Se guardan mis búsquedas?**
+ClipTweet recuerda en tu propio navegador el idioma, el tema y los últimos seis posts consultados. Esa información no sale de tu dispositivo.
 
 ---
 
-<p align="center"><sub>ClipTweet · REA de twittervideodownloader.com · HTML, CSS y JavaScript puro</sub></p>
+## Uso responsable
+
+ClipTweet es una herramienta independiente y no está afiliada a X Corp. Descargá solo videos propios o contenido que tengas permiso de usar. Respetá los derechos de autor y las condiciones de uso de X.
+
+---
+
+<p align="center"><sub>ClipTweet · Descargador de videos y GIFs de X · Hecho con HTML, CSS y JavaScript</sub></p>
