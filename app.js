@@ -338,6 +338,7 @@
         method: 'GET',
         mode: 'cors',
         credentials: 'omit',
+        referrerPolicy: 'no-referrer',
         headers: { Accept: 'application/json' },
         signal: ctrl.signal,
       });
@@ -843,7 +844,7 @@
     if (label) label.textContent = t('downloading');
 
     try {
-      const resp = await fetch(variant.url, { mode: 'cors', credentials: 'omit' });
+      const resp = await fetch(variant.url, { mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer' });
       if (!resp.ok) throw new Error('http_' + resp.status);
       const total = Number(resp.headers.get('content-length')) || 0;
       const mime = resp.headers.get('content-type') || 'video/mp4';
@@ -892,7 +893,7 @@
       }, 2400);
     } catch (err) {
       // Fallback: abrir el MP4 directo de la CDN en una pestaña nueva
-      window.open(variant.url, '_blank', 'noopener');
+      openExternal(variant.url);
       toast(t('toastFallback'), 'warn');
     } finally {
       btn.classList.remove('is-busy');
@@ -936,6 +937,19 @@
      Vista previa
      ------------------------------------------------------------------------ */
 
+  // Abre una URL externa sin Referer (video.twimg.com responde 403 si el
+  // Referer no es de x.com/twitter.com o si falta en un contexto no permitido).
+  function openExternal(url) {
+    const a = document.createElement('a');
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+
   function openPreview(idx) {
     const result = state.current;
     const item = result && result.items[idx];
@@ -943,14 +957,14 @@
     const best = decorateVariants(item)[0];
     if (!best || !isVideoCdnUrl(best.url)) return;
     if (typeof els.previewDialog.showModal !== 'function') {
-      window.open(best.url, '_blank', 'noopener');
+      openExternal(best.url);
       return;
     }
     els.previewVideo.src = best.url;
     try {
       els.previewDialog.showModal();
     } catch (err) {
-      window.open(best.url, '_blank', 'noopener');
+      openExternal(best.url);
       return;
     }
     const p = els.previewVideo.play();
