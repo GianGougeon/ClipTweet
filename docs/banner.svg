@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.55" stop-color="#3730a3"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="play" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="marco">
+      <rect width="1200" height="340" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+
+  <g clip-path="url(#marco)">
+    <!-- trama de puntos -->
+    <rect width="1200" height="340" fill="url(#dots)"/>
+
+    <!-- halos decorativos -->
+    <circle cx="1032" cy="170" r="250" fill="#ffffff" fill-opacity="0.035"/>
+    <circle cx="1150" cy="30" r="150" fill="#22d3ee" fill-opacity="0.12"/>
+    <circle cx="800" cy="350" r="150" fill="#6366f1" fill-opacity="0.22"/>
+    <circle cx="1032" cy="170" r="200" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2"/>
+    <circle cx="1032" cy="170" r="308" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-dasharray="4 12"/>
+
+    <!-- marco de película (perforaciones) -->
+    <g fill="#ffffff" fill-opacity="0.07">
+      <rect x="28" y="14" width="22" height="11" rx="3"/>
+      <rect x="76" y="14" width="22" height="11" rx="3"/>
+      <rect x="124" y="14" width="22" height="11" rx="3"/>
+      <rect x="172" y="14" width="22" height="11" rx="3"/>
+      <rect x="220" y="14" width="22" height="11" rx="3"/>
+      <rect x="268" y="14" width="22" height="11" rx="3"/>
+      <rect x="316" y="14" width="22" height="11" rx="3"/>
+      <rect x="364" y="14" width="22" height="11" rx="3"/>
+      <rect x="412" y="14" width="22" height="11" rx="3"/>
+      <rect x="460" y="14" width="22" height="11" rx="3"/>
+      <rect x="508" y="14" width="22" height="11" rx="3"/>
+      <rect x="556" y="14" width="22" height="11" rx="3"/>
+      <rect x="604" y="14" width="22" height="11" rx="3"/>
+      <rect x="652" y="14" width="22" height="11" rx="3"/>
+      <rect x="700" y="14" width="22" height="11" rx="3"/>
+      <rect x="748" y="14" width="22" height="11" rx="3"/>
+      <rect x="796" y="14" width="22" height="11" rx="3"/>
+      <rect x="844" y="14" width="22" height="11" rx="3"/>
+      <rect x="892" y="14" width="22" height="11" rx="3"/>
+      <rect x="940" y="14" width="22" height="11" rx="3"/>
+      <rect x="988" y="14" width="22" height="11" rx="3"/>
+      <rect x="1036" y="14" width="22" height="11" rx="3"/>
+      <rect x="1084" y="14" width="22" height="11" rx="3"/>
+      <rect x="1132" y="14" width="22" height="11" rx="3"/>
+      <rect x="28" y="315" width="22" height="11" rx="3"/>
+      <rect x="76" y="315" width="22" height="11" rx="3"/>
+      <rect x="124" y="315" width="22" height="11" rx="3"/>
+      <rect x="172" y="315" width="22" height="11" rx="3"/>
+      <rect x="220" y="315" width="22" height="11" rx="3"/>
+      <rect x="268" y="315" width="22" height="11" rx="3"/>
+      <rect x="316" y="315" width="22" height="11" rx="3"/>
+      <rect x="364" y="315" width="22" height="11" rx="3"/>
+      <rect x="412" y="315" width="22" height="11" rx="3"/>
+      <rect x="460" y="315" width="22" height="11" rx="3"/>
+      <rect x="508" y="315" width="22" height="11" rx="3"/>
+      <rect x="556" y="315" width="22" height="11" rx="3"/>
+      <rect x="604" y="315" width="22" height="11" rx="3"/>
+      <rect x="652" y="315" width="22" height="11" rx="3"/>
+      <rect x="700" y="315" width="22" height="11" rx="3"/>
+      <rect x="748" y="315" width="22" height="11" rx="3"/>
+      <rect x="796" y="315" width="22" height="11" rx="3"/>
+      <rect x="844" y="315" width="22" height="11" rx="3"/>
+      <rect x="892" y="315" width="22" height="11" rx="3"/>
+      <rect x="940" y="315" width="22" height="11" rx="3"/>
+      <rect x="988" y="315" width="22" height="11" rx="3"/>
+      <rect x="1036" y="315" width="22" height="11" rx="3"/>
+      <rect x="1084" y="315" width="22" height="11" rx="3"/>
+      <rect x="1132" y="315" width="22" height="11" rx="3"/>
+    </g>
+  </g>
+
+  <!-- tarjeta de video -->
+  <g>
+    <rect x="925" y="58" width="215" height="224" rx="22" fill="#ffffff" fill-opacity="0.10"/>
+    <rect x="925" y="58" width="215" height="224" rx="22" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="943" y="76" width="179" height="118" rx="12" fill="#0b1020" fill-opacity="0.45"/>
+    <circle cx="1032.5" cy="135" r="31" fill="#ffffff" fill-opacity="0.96"/>
+    <polygon points="1024,120 1024,150 1049,135" fill="url(#play)"/>
+    <!-- barra de progreso -->
+    <rect x="956" y="178" width="153" height="5" rx="2.5" fill="#ffffff" fill-opacity="0.22"/>
+    <rect x="956" y="178" width="92" height="5" rx="2.5" fill="#22d3ee"/>
+    <circle cx="1048" cy="180.5" r="4.5" fill="#ffffff"/>
+    <!-- líneas de texto -->
+    <rect x="943" y="210" width="118" height="10" rx="5" fill="#ffffff" fill-opacity="0.50"/>
+    <rect x="943" y="228" width="78" height="9" rx="4.5" fill="#ffffff" fill-opacity="0.28"/>
+    <!-- insignia de descarga -->
+    <circle cx="1122" cy="262" r="28" fill="url(#badge)" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2"/>
+    <g fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1122 248v19"/>
+      <path d="M1114 259l8 8 8-8"/>
+      <path d="M1112 274h20"/>
+    </g>
+  </g>
+
+  <!-- marca -->
+  <g transform="translate(70,56) scale(0.85)">
+    <rect width="64" height="64" rx="16" fill="url(#mark)"/>
+    <path d="M25 19.5v25l21-12.5z" fill="#ffffff"/>
+  </g>
+
+  <!-- texto -->
+  <text x="140" y="104" fill="#ffffff" font-size="64" font-weight="700">ClipTweet</text>
+  <text x="72" y="164" fill="#c7d2fe" font-size="26">Videos y GIFs de X en todas sus calidades</text>
+
+  <!-- chips de tecnología -->
+  <g font-size="19" font-weight="600">
+    <g transform="translate(72,210)">
+      <rect width="104" height="40" rx="20" fill="#ffffff" fill-opacity="0.13"/>
+      <text x="52" y="26" fill="#eef2ff" text-anchor="middle">HTML5</text>
+    </g>
+    <g transform="translate(188,210)">
+      <rect width="96" height="40" rx="20" fill="#ffffff" fill-opacity="0.13"/>
+      <text x="48" y="26" fill="#eef2ff" text-anchor="middle">CSS3</text>
+    </g>
+    <g transform="translate(296,210)">
+      <rect width="144" height="40" rx="20" fill="#ffffff" fill-opacity="0.13"/>
+      <text x="72" y="26" fill="#eef2ff" text-anchor="middle">JavaScript</text>
+    </g>
+    <g transform="translate(452,210)">
+      <rect width="166" height="40" rx="20" fill="#ffffff" fill-opacity="0.13"/>
+      <text x="83" y="26" fill="#eef2ff" text-anchor="middle">100 % cliente</text>
+    </g>
+    <g transform="translate(630,210)">
+      <rect width="158" height="40" rx="20" fill="#ffffff" fill-opacity="0.13"/>
+      <text x="79" y="26" fill="#eef2ff" text-anchor="middle">Sin frameworks</text>
+    </g>
+  </g>
+</svg>
